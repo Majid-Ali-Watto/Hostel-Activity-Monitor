@@ -1,0 +1,4 @@
+# Package integrity hashes in lockfiles and install logs (reviewed, not secrets).
+(^|/)package-lock\.json$
+(^|/)yarn\.lock$
+(^|/)yarn-error\.log$
